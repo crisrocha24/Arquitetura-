@@ -1,41 +1,116 @@
+
 /* =====================================================================
-   CONTEÚDO DO SITE: altere este arquivo para personalizar sua página.
-   Mantenha cada imagem ou documento na pasta correspondente dentro de assets.
+   CONTEÚDO E CONFIGURAÇÕES DO SITE
+
+   Este arquivo reúne as informações utilizadas pelo site da Kelly Coelho.
+
+   Para personalizar a página, altere os dados neste arquivo, sem precisar
+   modificar a estrutura HTML ou as funcionalidades do site.
+
+   IMPORTANTE:
+   - Mantenha as imagens e documentos nas pastas correspondentes de assets.
+   - Confira os caminhos dos arquivos antes de cadastrar novos projetos.
+   - Utilize somente informações e materiais autorizados para publicação.
    ===================================================================== */
+
 window.KELLY_COELHO = {
-  /* 1. CONTATO, LOGO E REDES SOCIAIS
-     Os campos vazios não são mostrados como informações de contato. */
+
+  /* ===================================================================
+     1. CONFIGURAÇÕES DE CONTATO, IDENTIDADE VISUAL E REDES SOCIAIS
+
+     Nesta seção ficam os dados profissionais exibidos no site.
+     Os campos vazios podem permanecer assim quando forem opcionais.
+     =================================================================== */
+
   config: {
-    /* Troque pela imagem do seu logo em assets/logo, por exemplo:
-       'assets/logo/logo-kelly.png'. Vazio mantém o símbolo dourado atual. */
+
+    // Caminho do logotipo dentro da pasta assets/logo.
+    // Exemplo: 'assets/logo/logo-kelly.png'.
+    // Se ficar vazio, o site mantém o símbolo visual padrão.
     logoImage: '',
 
-    /* Seu e-mail profissional. Exemplo: 'contato@seudominio.com.br'. */
+    // E-mail profissional utilizado nos links de contato.
     email: 'kellycoelho.arq@gmail.com',
 
-    /* WhatsApp com código do Brasil, DDD e número, somente números.
-       Exemplo: '5511999999999'. */
+    // Número do WhatsApp com código do país e DDD.
+    // Informe somente números, sem espaços, parênteses ou traços.
+    // Exemplo: '5511999999999'.
     whatsapp: '5585996314441',
 
-    /* Perfil profissional do Instagram. Atualize o endereço se mudar de usuário. */
+    // Endereço do perfil profissional no Instagram.
     instagram: 'https://www.instagram.com/coelho.projetos/',
 
-    /* Alternativa por e-mail se o número do WhatsApp estiver vazio ou inválido. */
+    // Serviço responsável por receber as solicitações enviadas por e-mail.
+    // A integração utiliza o FormSubmit.
     formEndpoint: 'https://formsubmit.co/ajax/kellycoelho.arq@gmail.com',
 
-    /* Registro profissional, caso queira publicá-lo. Vazio mantém oculto. */
+    // Número de registro profissional no CAU.
+    // Quando preenchido, será exibido no rodapé do site.
+    // Deixe vazio caso não queira publicar essa informação.
     cau: ''
   },
 
-  /* 2. PORTFÓLIO
-     As fotos ficam em assets/projetos/residencial ou corporativo.
-     Copie um objeto de projeto para cadastrar outro.
-     category: 'residencial' ou 'corporativo'.
-     cover: caminho da foto principal.
-     gallery: fotos adicionais do mesmo projeto.
-    documents: PDFs opcionais em assets/documentos.
-    Deixe isExample: true somente para estudos demonstrativos. */
+
+  /* ===================================================================
+     2. PORTFÓLIO DE PROJETOS
+
+     Cada objeto representa um projeto apresentado no portfólio.
+
+     Para cadastrar um novo projeto:
+     1. Adicione suas imagens na pasta residencial ou corporativo.
+     2. Copie a estrutura de um dos projetos abaixo.
+     3. Altere os campos com as informações do novo projeto.
+     4. Confira os caminhos das imagens e documentos.
+
+     CAMPOS DE CADA PROJETO:
+
+     name:
+       Nome apresentado no cartão e nos detalhes do projeto.
+
+     category:
+       Categoria utilizada nos filtros do portfólio.
+       Valores aceitos: 'residencial' ou 'corporativo'.
+
+     location:
+       Cidade, estado ou localização do projeto.
+       Pode ficar vazia quando essa informação não for divulgada.
+
+     description:
+       Descrição apresentada na janela de detalhes do projeto.
+
+     services:
+       Lista de serviços relacionados ao projeto.
+       Exemplo: ['Projeto arquitetônico', 'Planta baixa'].
+
+     cover:
+       Caminho da imagem principal exibida no cartão do portfólio.
+
+     gallery:
+       Lista de imagens complementares exibidas na galeria.
+       Cada imagem deve ser informada como um caminho dentro de assets.
+
+     documents:
+       Lista opcional de documentos PDF relacionados ao projeto.
+       Cada documento possui:
+       - name: nome apresentado para o visitante.
+       - file: caminho do arquivo PDF.
+
+     additionalInfo:
+       Informação complementar apresentada nos detalhes do projeto.
+
+     isExample:
+       false: identifica um projeto cadastrado como projeto real.
+       true ou campo ausente: identifica um estudo demonstrativo.
+
+     =================================================================== */
+
   projects: [
+
+    /* ---------------------------------------------------------------
+       PROJETO 01 — APARTAMENTO ESTUDANTIL
+       Categoria: residencial
+       --------------------------------------------------------------- */
+
     {
       name: 'Apartamento estudantil',
       category: 'residencial',
@@ -50,6 +125,12 @@ window.KELLY_COELHO = {
       additionalInfo: '',
       isExample: false
     },
+
+    /* ---------------------------------------------------------------
+       PROJETO 02 — CASA DE PRAIA
+       Categoria: residencial
+       --------------------------------------------------------------- */
+
     {
       name: 'Casa de praia',
       category: 'residencial',
@@ -65,6 +146,12 @@ window.KELLY_COELHO = {
       additionalInfo: '',
       isExample: false
     },
+
+    /* ---------------------------------------------------------------
+       PROJETO 03 — KITNETS
+       Categoria: residencial
+       --------------------------------------------------------------- */
+
     {
       name: 'Kitnets',
       category: 'residencial',
@@ -85,6 +172,12 @@ window.KELLY_COELHO = {
       additionalInfo: '',
       isExample: false
     },
+
+    /* ---------------------------------------------------------------
+       PROJETO 04 — CASA DE EVENTOS
+       Categoria: residencial
+       --------------------------------------------------------------- */
+
     {
       name: 'Casa de eventos',
       category: 'residencial',
@@ -100,6 +193,12 @@ window.KELLY_COELHO = {
       additionalInfo: '',
       isExample: false
     },
+
+    /* ---------------------------------------------------------------
+       PROJETO 05 — ESCRITÓRIO DE ADVOCACIA
+       Categoria: corporativo
+       --------------------------------------------------------------- */
+
     {
       name: 'Escritório de advocacia',
       category: 'corporativo',
@@ -118,6 +217,12 @@ window.KELLY_COELHO = {
       additionalInfo: '',
       isExample: false
     },
+
+    /* ---------------------------------------------------------------
+       PROJETO 06 — SALA PRESIDENCIAL
+       Categoria: corporativo
+       --------------------------------------------------------------- */
+
     {
       name: 'Sala presidencial',
       category: 'corporativo',
@@ -130,18 +235,47 @@ window.KELLY_COELHO = {
       additionalInfo: '',
       isExample: false
     }
+
   ],
 
-  /* 3. DEPOIMENTOS
-     Adicione relatos verdadeiros aprovados pelos clientes.
-     A foto é opcional; use apenas uma imagem autorizada em assets/depoimentos.
-     Exemplo:
-     {
-       quote: 'Comentário autorizado pelo cliente.',
-       author: 'Nome autorizado',
-       context: 'Projeto residencial',
-       photo: 'assets/depoimentos/cliente.jpg'
-     }
-     Deixe photo vazio ou remova o campo para mostrar o relato sem fotografia. */
-  testimonials: []
+
+  /* ===================================================================
+     3. DEPOIMENTOS DE CLIENTES
+
+     Esta seção permite apresentar relatos de clientes no site.
+
+     Cadastre somente depoimentos verdadeiros e autorizados para
+     divulgação.
+
+     CAMPOS:
+
+     quote:
+       Texto do depoimento autorizado.
+
+     author:
+       Nome do cliente, conforme autorização recebida.
+
+     context:
+       Contexto do projeto ou serviço relacionado ao depoimento.
+
+     photo:
+       Caminho opcional da fotografia do cliente dentro de assets/depoimentos.
+
+     A fotografia é opcional. O depoimento também pode ser exibido
+     sem imagem.
+     =================================================================== */
+
+  testimonials: [
+
+    // Exemplo de estrutura para cadastrar um depoimento autorizado:
+    //
+    // {
+    //   quote: 'Comentário autorizado pelo cliente.',
+    //   author: 'Nome autorizado',
+    //   context: 'Projeto residencial',
+    //   photo: 'assets/depoimentos/cliente.jpg'
+    // }
+
+  ]
+
 };
