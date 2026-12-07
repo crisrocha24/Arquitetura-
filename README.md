@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 ![Projeto de arquitetura de Kelly Coelho](assets/capa-readme.jpeg)
 
@@ -6,7 +6,7 @@
 
 **Arquitetura, identidade e funcionalidade em cada projeto.**
 
-Site institucional desenvolvido para apresentar projetos arquitetônicos, fortalecer a presença digital e facilitar o contato com clientes.
+Site institucional desenvolvido para apresentar projetos arquitetônicos, valorizar o portfólio profissional e facilitar o contato com clientes.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -18,33 +18,44 @@ Site institucional desenvolvido para apresentar projetos arquitetônicos, fortal
 
 ## Sobre o projeto
 
-Site institucional criado para a apresentação profissional do trabalho de Kelly Coelho, com foco em arquitetura residencial e corporativa. A interface reúne informações sobre os serviços, projetos selecionados e canais de contato.
+Site institucional desenvolvido para apresentar o trabalho profissional de Kelly Coelho, com foco em arquitetura residencial e corporativa.
+
+O projeto busca transmitir a identidade profissional da marca por meio de uma interface organizada, responsiva e acessível, reunindo informações sobre os serviços, projetos selecionados e canais de contato.
 
 ## Funcionalidades
 
 - Apresentação profissional e áreas de atuação.
 - Portfólio com filtros por categoria.
 - Galeria de imagens e detalhes dos projetos.
-- Seção preparada para depoimentos autorizados.
-- Formulário de solicitação de orçamento.
+- Estrutura preparada para documentos dos projetos.
+- Seção de depoimentos.
+- Formulário para solicitação de orçamento.
 - Contato por WhatsApp e e-mail.
-- Layout responsivo e navegação acessível.
+- Layout responsivo.
+- Navegação com recursos de acessibilidade.
 
 ## Tecnologias
 
-- HTML5
-- CSS3
-- JavaScript
+- **HTML5:** estrutura e organização do conteúdo.
+- **CSS3:** identidade visual, layout e responsividade.
+- **JavaScript:** conteúdo dinâmico e interações da página.
 
-## Estrutura
+## Estrutura do projeto
 
 ```text
-.
+Arquitetura/
+├── .vscode/
+│   └── tasks.json
 ├── assets/
+│   ├── capa-readme.jpeg
+│   ├── .gitkeep
 │   ├── depoimentos/
 │   ├── documentos/
 │   ├── logo/
 │   └── projetos/
+│       ├── corporativo/
+│       ├── residencial/
+│       └── README.md
 ├── css/
 │   └── estilos.css
 ├── js/
@@ -52,6 +63,7 @@ Site institucional criado para a apresentação profissional do trabalho de Kell
 │   └── site.js
 ├── favicon.svg
 ├── index.html
+├── INSTRUCOES.md
 └── README.md
 ```
 
@@ -63,7 +75,7 @@ Site institucional criado para a apresentação profissional do trabalho de Kell
 git clone https://github.com/crisrocha24/Arquitetura-.git
 ```
 
-2. Entre na pasta:
+2. Acesse a pasta:
 
 ```bash
 cd Arquitetura-
@@ -75,19 +87,21 @@ cd Arquitetura-
 python -m http.server 8000
 ```
 
-4. Abra no navegador: [http://localhost:8000](http://localhost:8000).
+4. Acesse no navegador:
+
+http://localhost:8000
+
+## Documentação
+
+O projeto possui um arquivo de instruções para orientar a organização e manutenção dos materiais:
+
+- **[INSTRUCOES.md](INSTRUCOES.md):** orientações para adicionar imagens, logotipo, documentos PDF e depoimentos.
 
 ## Publicação
 
-O projeto está preparado para hospedagem estática no GitHub Pages.
+O projeto está em desenvolvimento e ainda não foi publicado.
 
-1. No repositório, acesse **Settings**.
-2. Abra **Pages** no menu lateral.
-3. Em **Build and deployment**, selecione **Deploy from a branch**.
-4. Escolha a branch **main** e a pasta **/(root)**.
-5. Clique em **Save** e aguarde a publicação.
-
-Depois que o GitHub Pages disponibilizar o endereço, adicione o link do site nesta seção.
+A hospedagem estática poderá ser configurada posteriormente pelo GitHub Pages, utilizando a branch `main` e a pasta raiz do repositório.
 
 ## Desenvolvimento
 
@@ -95,4 +109,4 @@ Desenvolvido por **Cristina Rocha** como projeto independente, a partir de uma n
 
 [GitHub — Cristina Rocha](https://github.com/crisrocha24)
 
-**Status:** preparado para publicação. A ativação do GitHub Pages e a validação final do conteúdo dependem das etapas descritas acima.
+**Status:** em desenvolvimento, com estrutura e funcionalidades em organização e revisão.

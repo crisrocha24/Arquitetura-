@@ -1,6 +1,8 @@
 # Fotos dos depoimentos
 
-Coloque aqui a foto de perfil que o cliente autorizou para publicação. Cadastre o caminho no campo `photo` do depoimento em `js/conteudo.js`.
+Coloque nesta pasta as fotos de perfil dos clientes que autorizaram sua publicação no site.
+
+Para utilizar uma foto, informe o caminho no campo `photo` do depoimento correspondente, em `js/conteudo.js`.
 
 ```js
 {
@@ -11,4 +13,7 @@ Coloque aqui a foto de perfil que o cliente autorizou para publicação. Cadastr
 }
 ```
 
-A foto é opcional. Sem ela, o site exibe o comentário e a identificação autorizada, sem reservar um espaço vazio.
+**Importante:**
+- A foto é opcional.
+- Utilize somente fotos e depoimentos autorizados pelos clientes.
+- Sem uma foto, o site exibe o comentário e a identificação autorizada, sem deixar um espaço vazio.
